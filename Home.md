@@ -10,4 +10,8 @@ Circcash will be a cryptocurrency very similar to Bitcoin, but instead of using 
 
 There is absolutely no good reason to use SHA-256 or any other mining problem instead of Hashspin.
 
+Here is the old version of the Circcash whitepaper. An updated whitepaper will be released soon.
+
+https://github.com/jvanname/Zammazazzer/blob/master/CirclefishICO.pdf
+
 Notice: The old name for Circcash was Zammazazzer. The name has been changed since Zammazazzer is not a serious sounding name.
