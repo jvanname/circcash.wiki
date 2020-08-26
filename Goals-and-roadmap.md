@@ -6,7 +6,7 @@ It is important for people to develop ASICs to mine Circcash to reduce the chang
 
 Steps towards the goal:
 
-Level 1: CPU mining.
+Level 1: Competitive CPU mining (several people are mining Circcash at the same time).
 
 Level 2: GPU mining.
 
@@ -15,5 +15,3 @@ Level 3: FPGA mining.
 Level 4: ASIC mining.
 
 Strategy towards reaching this goal: Right now the main strategy towards reaching this goal is to simply advertise Circcash as much as possible and make Circcash as easy to use as possible. We also plan on educating the public about reversible computation and cryptocurrency technologies (these are topics that every computer programmer should know more about). We also want to get more people interested in Circcash by promoting an appreciation of science in the cryptocurrency community.
-
-Progress reports:
