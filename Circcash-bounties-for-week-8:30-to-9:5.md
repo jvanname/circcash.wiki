@@ -10,4 +10,4 @@ Conditions:
 
 2. You may not purposely disconnect the node until other entities have set up their node using a cloud computing service.
 
-Status: Open
+Status: # Closed
