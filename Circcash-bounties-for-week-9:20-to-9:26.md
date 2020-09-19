@@ -1,1 +1,1 @@
-There are no Circcash bounties for this period in time. Furthermore, there cannot be any significant Circcash bounties without Circcash sponsors to pay for the core development.
+There are no Circcash bounties for this period in time. Furthermore, there cannot be any significant Circcash bounties without enough Circcash sponsors to pay for the core development.
