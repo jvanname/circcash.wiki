@@ -1,1 +1,1 @@
-There are no Circcash bounties for this period in time. Furthermore, there cannot be any significant Circcash bounties without enough Circcash sponsors to pay for the core development. Besides, at this point in time, it is easier (and more helpful) to obtain the reward through mining than to attempt to win a bounty.
+There are no Circcash bounties for this period in time. Furthermore, since the core development needs revenue in order to operate, please expect for all bounties in the immediate future to be only available to Circcash sponsors.
