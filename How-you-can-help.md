@@ -6,4 +6,4 @@ https://github.com/sponsors/jvanname
 
 You can also donate CIRCs to this address (the Circcash developer may occasionally update this address):
 
-CZpdbssEjxf4sVthziWnor2agzKT7EgXxd
+CX8fygKWmMafkEbZn572DQ4h4WLa7hz6Gq
