@@ -7,3 +7,5 @@ https://github.com/sponsors/jvanname
 You can also donate CIRCs to this address (the Circcash developer may occasionally update this address):
 
 CX8fygKWmMafkEbZn572DQ4h4WLa7hz6Gq
+
+For the time being, these funds will be used to make sure that the Circcash developer can work full-time on Circcash, and these funds will be necessary for the long-term survival of Circcash.
