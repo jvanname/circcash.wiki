@@ -1,6 +1,4 @@
-Please use correct grammar, spelling, punctuation, and capitalization when communicating with Circcash members. Do not use slang or foul language. Please show respect.
-
-Twitter: https://twitter.com/JosephVanName1
+Please abide by the Circcash code of conduct in all of your communications.
 
 e-mail: circcash9192020@protonmail.com 
 
