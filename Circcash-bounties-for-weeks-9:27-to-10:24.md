@@ -1,1 +1,1 @@
-There are no Circcash bounties for this period in time. Furthermore, since the core development needs revenue in order to operate, please expect for all bounties in the immediate future to be only available to Circcash sponsors who sponsor Circcash at the level of $40 a month.
+There are no Circcash bounties for this period in time. Furthermore, since the core development needs revenue in order to operate, please expect for all bounties in the immediate future to be only available to Circcash sponsors who sponsor Circcash at least at the level of $40 a month.
