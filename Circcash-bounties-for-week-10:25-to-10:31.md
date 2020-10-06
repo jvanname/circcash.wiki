@@ -10,4 +10,4 @@ Conditions: This money has to be received in the monthly payout given on October
 
 Status: Open.
 
-Comments: Once the core development of Circcash receives a monthly sponsorship of at least $1000 a month, the Circcash core development team will attempt to give away around 1000 CIRCs per month as long as the Circcash bounty program is operational.
+Comments: Once the core development of Circcash receives a monthly sponsorship of at least $1000 a month, the Circcash core development team will attempt to give away at least around 1000 CIRCs per month as long as the Circcash bounty program is operational.
