@@ -3,3 +3,5 @@ Since Circcash has a temporary 12.5% development fund, Circcash will soon implem
 Level 1 bounties are open to the general public while Level 2-9 bounties are only available to sponsors. Higher level bounties require a higher tier sponsorship for participation. You will be eligible for Circcash bounties for the month after your sponsorship payment has been received. For example, if your payment has been received on November 22, then you will be eligible for Circcash bounties from November 22 to December 22.
 
 The Circcash bounty program will be operational at least until the Circcash Foundation is established and the Circcash Foundation has one full-time employee other than the original core developer.
+
+Send a grammatically correct message to circcash9192020@protonmail.com to claim your bounties.
