@@ -4,4 +4,4 @@ Level 1 bounties are open to the general public while Level 2-9 bounties are onl
 
 The Circcash bounty program will be operational at least until the Circcash Foundation is established and the Circcash Foundation has one full-time employee other than the original core developer.
 
-Send a grammatically correct message to circcash9192020@protonmail.com to claim your bounties.
+Send a grammatically correct message to circcash9192020@protonmail.com along with your Circcash address along with evidence that you have completed the task that the bounty is given for to claim your bounties. Entities who wish to receive bounties may need to authenticate their identities. Entities who willfully refuse to use correct grammar, spelling, punctuation, and capitalization may be permanently barred from receiving all bounties.
