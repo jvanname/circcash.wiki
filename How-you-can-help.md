@@ -4,7 +4,7 @@ You can sponsor the development of Circcash here. By sponsoring Circcash, you wi
 
 https://github.com/sponsors/jvanname
 
-You can also support the development of Circcash through Paypal.
+You can also support the development of Circcash through Paypal (if you are supporting Circcash through Paypal, you will need to contact the core developer Joseph Van Name to claim your bounty privileges).
 
 https://www.paypal.com/biz/fund?id=C36VSKMEBTJ9L
 
