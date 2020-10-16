@@ -4,6 +4,10 @@ You can sponsor the development of Circcash here. By sponsoring Circcash, you wi
 
 https://github.com/sponsors/jvanname
 
+You can also support the development of Circcash through Paypal.
+
+https://www.paypal.com/biz/fund?id=C36VSKMEBTJ9L
+
 Right now, the only way that you can influence the direction in which Circcash will develop or communicate with the Circcash development in any way besides setting up your node is by sponsoring its development.
 
 You can also donate CIRCs to this address (the Circcash developer may occasionally update this address):
