@@ -6,7 +6,7 @@ Level 4:
 
 Objective: Sponsor the development of Circcash at the level of $160 a month. 
 
-Conditions: This money has to be received in the monthly payout given on October 22, 2020. In order to qualify, the core developer must receive a total of $1000 as a monthly payout from all sponsors. If more than 10 entities sponsor at a level of at least $160 a month, the entities who sponsor at the higher level will be given priority over the entities who sponsor at lower levels. In the case that there are multiple entities who sponsor at the same level but who are among the top 10 sponsors, the winner(s) will be chosen at random.
+Conditions: This money has to be received in the monthly payout given on October 22, 2020. In order to qualify, the core developer must receive a total of $1000 as a monthly payout from all sponsors. If more than 10 entities sponsor at a level of at least $160 a month, the entities who sponsor at the higher level will be given priority over the entities who sponsor at lower levels. In the case that there are multiple entities who sponsor at the same level but who are among the top 10 sponsors, the winner(s) will be chosen at random. Entities who sponsor at levels which are multiples of $160 a month will not be guaranteed multiple rewards.
 
 Status: Open.
 
