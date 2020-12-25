@@ -1,17 +1,15 @@
-Circcash is a new cryptocurrency with very few users, so Circcash needs your support.
+Circcash is a relatively new cryptocurrency, so Circcash needs your support.
 
 You can sponsor the development of Circcash here. By sponsoring Circcash, you will have greater opportunities to earn Circcash bounties for your support.
 
-https://github.com/sponsors/jvanname
+Github: https://github.com/sponsors/jvanname
 
-You can also support the development of Circcash through Paypal (if you are supporting Circcash through Paypal, you will need to contact the core developer Joseph Van Name to claim your bounty privileges).
+PayPal: https://www.paypal.com/biz/fund?id=C36VSKMEBTJ9L
 
-https://www.paypal.com/biz/fund?id=C36VSKMEBTJ9L
+Circcash development address: CX8fygKWmMafkEbZn572DQ4h4WLa7hz6Gq
 
-Right now, the only way that you can influence the direction in which Circcash will develop or communicate with the Circcash development in any way besides setting up your node is by sponsoring its development.
+Litecoin development address: ltc1qtnp6c0a9xezev4ymfn8eh0jmhjfzayzhtn2msp
 
-You can also donate CIRCs to this address (the Circcash developer may occasionally update this address):
-
-CX8fygKWmMafkEbZn572DQ4h4WLa7hz6Gq
+Litecoin development address: MHdLB5D4tpCgk1rYSEZ7uVWXTQzVcc7oYt
 
 For the time being, these funds will be used to make sure that the Circcash developer can work full-time on Circcash, and these funds will be necessary for the long-term survival of Circcash.
