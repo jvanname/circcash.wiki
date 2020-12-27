@@ -1,3 +1,8 @@
-Here are some links that Circcash users have found or may find helpful.
+Here are some links that Circcash users have found or may find helpful. Circcash does not endorse any mining pools, exchanges (since they get hacked), or unofficial Circcash wallets. Except for the official Circcash website, these links are for your information only. Use them at your own risk.
 
-https://phoenixnap.com/kb/how-to-install-a-gui-on-ubuntu
+https://circcashcore.com/ (official Circcash core development website)
+
+https://www.bitsails.com/market?MarketName=BTC-CIRC
+
+https://chainz.cryptoid.info/circ/#!extraction
+
