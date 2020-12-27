@@ -2,7 +2,7 @@ Here are some links that Circcash users have found or may find helpful. Circcash
 
 https://circcashcore.com/ (official Circcash core development website)
 
-https://www.bitsails.com/market?MarketName=BTC-CIRC
+https://www.bitsails.com/market?MarketName=BTC-CIRC (Exchange)
 
-https://chainz.cryptoid.info/circ/#!extraction
+https://chainz.cryptoid.info/circ/#!extraction (Block explorer)
 
