@@ -6,7 +6,7 @@ Github: https://github.com/sponsors/jvanname
 
 PayPal: https://www.paypal.com/biz/fund?id=C36VSKMEBTJ9L
 
-Circcash development address: CX8fygKWmMafkEbZn572DQ4h4WLa7hz6Gq (this address may be updated)
+Circcash development address: CULtvrs3RL3Jjj8dXTLCuJZuQk8MTbpYvG (this address may be updated)
 
 Litecoin development address: ltc1qtnp6c0a9xezev4ymfn8eh0jmhjfzayzhtn2msp
 
