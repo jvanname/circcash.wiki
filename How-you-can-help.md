@@ -1,4 +1,4 @@
-Circcash is a relatively new cryptocurrency, so Circcash needs your support.
+Circcash is a relatively new cryptocurrency, so Circcash needs your support. The best way to help with Circcash is to spread the word so that others learn about Circcash. You can also sponsor Circcash.
 
 You can sponsor the development of Circcash here. By sponsoring Circcash, you will have greater opportunities to earn Circcash bounties for your support.
 
