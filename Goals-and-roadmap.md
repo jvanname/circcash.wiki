@@ -6,9 +6,9 @@ It is important for people to develop ASICs to mine Circcash to reduce the chang
 
 Steps towards the goal:
 
-Level 1: Competitive CPU mining (several people are mining Circcash at the same time). <-- WE ARE HERE. YAY!!!
+Level 1: Competitive CPU mining (several people are mining Circcash at the same time).
 
-Level 2: GPU mining.
+Level 2: GPU mining. <--(7/24/2021) WE ARE HERE. YAY!!!
 
 Level 3: FPGA mining.
 
@@ -25,3 +25,4 @@ Once Circcash has accomplished its goals and has become a competitive cryptocurr
 The development of Circcash is guided by the Circcash community. If you want certain funds to be spent on something, then you are free to make suggestions. However, I ask that you sign all suggestions with your private key attached to your Circcash wallet so that I may take your suggestions seriously.
 
 12/24/2020: We are making satisfactory progress on Level 1.
+7/24/2020: We have finally upgraded to Level 2. There is still a long way until we get to ASIC mining.
