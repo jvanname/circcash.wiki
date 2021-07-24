@@ -25,4 +25,5 @@ Once Circcash has accomplished its goals and has become a competitive cryptocurr
 The development of Circcash is guided by the Circcash community. If you want certain funds to be spent on something, then you are free to make suggestions. However, I ask that you sign all suggestions with your private key attached to your Circcash wallet so that I may take your suggestions seriously.
 
 12/24/2020: We are making satisfactory progress on Level 1.
-7/24/2020: We have finally upgraded to Level 2. There is still a long way until we get to ASIC mining.
+
+7/24/2021: We have finally upgraded to Level 2. There is still a long way until we get to ASIC mining.
