@@ -6,7 +6,7 @@ It is important for people to develop ASICs to mine Circcash to reduce the chang
 
 Steps towards the goal:
 
-Level 1: Competitive CPU mining (several people are mining Circcash at the same time).
+Level 1: Competitive CPU mining (several people are mining Circcash at the same time).<--(8/7/2021) We are here. BOO!!!
 
 Level 2: GPU mining. <--(7/24/2021) WE ARE HERE. YAY!!!
 
