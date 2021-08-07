@@ -27,3 +27,5 @@ The development of Circcash is guided by the Circcash community. If you want cer
 12/24/2020: We are making satisfactory progress on Level 1.
 
 7/24/2021: We have finally upgraded to Level 2. There is still a long way until we get to ASIC mining.
+
+8/7/2021: We have been demoted back to Level 1. Please increase your hash rate. Please buy Circcash to incentivize an increased hash rate.
