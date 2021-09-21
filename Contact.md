@@ -2,4 +2,4 @@ Please abide by the Circcash code of conduct in all of your communications. Anyo
 
 e-mail: circcash9192020@protonmail.com
 
-Telegram: https://t.me/circcashgroup 
+Telegram: https://t.me/circcashchat (not maintained by core developer)
