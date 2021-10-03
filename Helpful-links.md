@@ -3,7 +3,5 @@ unofficial social media groups, or unofficial Circcash wallets. Except for the o
 
 https://circcashcore.com/ (official Circcash core development website)
 
-https://www.bitsails.com/market?MarketName=BTC-CIRC (Exchange)
-
 https://chainz.cryptoid.info/circ/#!extraction (Block explorer)
 
