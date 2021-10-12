@@ -7,3 +7,4 @@ https://circcashcore.com/ (official Circcash core development website)
 
 https://chainz.cryptoid.info/circ/#!extraction (Block explorer)
 
+https://t.me/circcashchat (Telegram chat)
